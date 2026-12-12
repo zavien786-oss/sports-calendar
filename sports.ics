@@ -6,13 +6,14 @@ X-WR-CALNAME:🏏 Cricket (India) / ⚽ FIFA World Cup / 🎾 Grand Slams
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:🏏 India Women U19 vs Indonesia Women U19\, 2nd Match\, Group A
- \, ACC Womens U19 Asia Cup 2026 (T20) — indonesia women u19 27/2
+ \, ACC Womens U19 Asia Cup 2026 (T20) — India Women U19 won by 9 wkts
 DTSTART;TZID=America/New_York:20261211T040000
 DTEND;TZID=America/New_York:20261211T080000
-DTSTAMP:20261211T093941Z
+DTSTAMP:20261212T025246Z
 UID:cricket-9183ea20-83f0-43df-8fbd-651ed54a0071@sports-calendar
-DESCRIPTION:Indonesia Women U19 opt to bat\nindonesia women u19 Inning 1: 
- 27/2 (8 ov)
+DESCRIPTION:India Women U19 won by 9 wkts\nindonesia women u19 Inning 1: 5
+ 4/10 (19.4 ov)\nIndia Women U19\,Indonesia Women U19 Inning 1: 59/1 (5.3 o
+ v)
 LOCATION:ICC Academy Ground No 2\, Dubai
 END:VEVENT
 END:VCALENDAR
