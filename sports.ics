@@ -5,26 +5,26 @@ X-WR-CALNAME:🏏 Cricket (India) / ⚽ FIFA World Cup / 🎾 Grand Slams
  / ⚾ Braves
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:🏏 India Women U19 vs Thailand Women U19\, 9th Match\, Group A\,
+  ACC Womens U19 Asia Cup 2026 (T20) — IND W-U19 182/4\, Thailand Women U
+ 19 56/5
+DTSTART;TZID=America/New_York:20261214T233000
+DTEND;TZID=America/New_York:20261215T033000
+DTSTAMP:20261215T082625Z
+UID:cricket-493364b4-27cb-4378-8d3f-73a306957ee8@sports-calendar
+DESCRIPTION:Thailand Women U19 need 127 runs in 18 balls\nIndia Women U19 
+ Inning 1: 182/4 (20 ov)\nThailand Women U19 Inning 1: 56/5 (17 ov)
+LOCATION:ICC Academy Ground No 2\, Dubai
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏏 India Women U19 vs Pakistan Women U19\, 6th Match\, Group A\,
   ACC Womens U19 Asia Cup 2026 (T20) — India Women U19 won by 99 runs
 DTSTART;TZID=America/New_York:20261213T040000
 DTEND;TZID=America/New_York:20261213T080000
-DTSTAMP:20261214T104655Z
+DTSTAMP:20261215T082625Z
 UID:cricket-3f3f18e5-52db-4e52-8828-13023553963b@sports-calendar
 DESCRIPTION:India Women U19 won by 99 runs\nindia women u19 Inning 1: 188/
  4 (20 ov)\nIndia Women U19\,Pakistan Women U19 Inning 1: 89/10 (19.2 ov)
-LOCATION:ICC Academy Ground No 2\, Dubai
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏏 India Women U19 vs Indonesia Women U19\, 2nd Match\, Group A
- \, ACC Womens U19 Asia Cup 2026 (T20) — India Women U19 won by 9 wkts
-DTSTART;TZID=America/New_York:20261211T040000
-DTEND;TZID=America/New_York:20261211T080000
-DTSTAMP:20261214T104655Z
-UID:cricket-9183ea20-83f0-43df-8fbd-651ed54a0071@sports-calendar
-DESCRIPTION:India Women U19 won by 9 wkts\nindonesia women u19 Inning 1: 5
- 4/10 (19.4 ov)\nIndia Women U19\,Indonesia Women U19 Inning 1: 59/1 (5.3 o
- v)
 LOCATION:ICC Academy Ground No 2\, Dubai
 END:VEVENT
 END:VCALENDAR
