@@ -4,26 +4,4 @@ PRODID:-//sports-calendar-aggregator//github.com//
 X-WR-CALNAME:🏏 Cricket (India) / ⚽ FIFA World Cup / 🎾 Grand Slams 
  / ⚾ Braves
 X-WR-TIMEZONE:America/New_York
-BEGIN:VEVENT
-SUMMARY:🏏 South Africa Women vs India Women\, 3rd T20I\, India Women to
- ur of South Africa\, 2026 (T20) — INDW 134/7\, RSAW 110/3
-DTSTART;TZID=America/New_York:20261230T110000
-DTEND;TZID=America/New_York:20261230T150000
-DTSTAMP:20261230T184429Z
-UID:cricket-4ac4194e-ebeb-415b-b740-56163a0f6f21@sports-calendar
-DESCRIPTION:South Africa Women need 25 runs in 33 balls\nIndia Women Innin
- g 1: 134/7 (20 ov)\nSouth Africa Women Inning 1: 110/3 (14.3 ov)
-LOCATION:Senwes Park\, Potchefstroom
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏏 India vs Sri Lanka\, 3rd T20I\, Sri Lanka tour of India\, 202
- 6 (T20) — India won by 17 runs
-DTSTART;TZID=America/New_York:20261227T083000
-DTEND;TZID=America/New_York:20261227T123000
-DTSTAMP:20261230T184429Z
-UID:cricket-f39855ec-4746-4f00-9de8-f6623a4ee5e6@sports-calendar
-DESCRIPTION:India won by 17 runs\nindia Inning 1: 259/6 (20 ov)\nIndia\,Sr
- i Lanka Inning 1: 242/10 (19.4 ov)
-LOCATION:Maharashtra Cricket Association Stadium\, Pune
-END:VEVENT
 END:VCALENDAR
