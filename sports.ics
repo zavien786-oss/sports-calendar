@@ -4,4 +4,15 @@ PRODID:-//sports-calendar-aggregator//github.com//
 X-WR-CALNAME:🏏 Cricket (India) / ⚽ FIFA World Cup / 🎾 Grand Slams 
  / ⚾ Braves
 X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:🏏 South Africa Women vs India Women\, 3rd T20I\, India Women to
+ ur of South Africa\, 2026 (T20) — South Africa Women won by 7 wkts
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T150000
+DTSTAMP:20270101T234436Z
+UID:cricket-4ac4194e-ebeb-415b-b740-56163a0f6f21@sports-calendar
+DESCRIPTION:South Africa Women won by 7 wkts\nIndia Women Inning 1: 134/7 
+ (20 ov)\nSouth Africa Women Inning 1: 136/3 (17.2 ov)
+LOCATION:Senwes Park\, Potchefstroom
+END:VEVENT
 END:VCALENDAR
